@@ -1,0 +1,25 @@
+# SPDX-FileCopyrightText: 2026 Kasidet Watthanaphonphairot
+# SPDX-License-Identifier: Apache-2.0
+
+.env
+.env.*
+*.env
+secrets.*
+*.pem
+*.key
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+*.mp4
+*.mov
+*.mkv
+*.zip
+sources/
+private/
+reports/
+*.log
+*.pdf
+*.docx
+!assets/article-template.docx

@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Kasidet Watthanaphonphairot
+# SPDX-License-Identifier: Apache-2.0
+
+interface:
+  display_name: "Capstone Research Assistant"
+  short_description: "Plan experiments, audit evidence and draft engineering papers"
+  default_prompt: "Use $capstone-research-assistant to turn my project into a research question, identify the evidence I have and outline an English paper. Flag what still needs testing."
